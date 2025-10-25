@@ -1,0 +1,338 @@
+@keyframes moon-revolve {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes moon-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.planet-saturn-img-only .planet-detail,
+.planet-saturn-img-only .saturn-ring-realistic {
+  display: none !important;
+}
+@keyframes planet-rotate-slow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.planet-detail {
+  @keyframes planet-rotate-slow {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+.planet-detail {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  box-shadow: 0 0 16px 2px #000a, 0 0 0 1px #fff2 inset;
+}
+.realistic-shadow {
+  box-shadow: 0 8px 32px 0 #000b, 0 0 0 1px #fff2 inset;
+}
+/* Mercury: rocky, cratered */
+.planet-mercury-detail {
+  background: radial-gradient(circle at 60% 40%, #b0b0b0 70%, #888 100%);
+  filter: brightness(0.95) contrast(1.1);
+}
+/* Venus: thick clouds, yellowish */
+.planet-venus-detail {
+  background: radial-gradient(circle at 50% 30%, #e6d16a 60%, #bfae5a 100%);
+  filter: brightness(1.05) contrast(1.1);
+}
+/* Earth: blue, green, white clouds */
+.planet-earth-detail {
+  background: radial-gradient(
+    circle at 60% 40%,
+    #3a8dde 60%,
+    #1b5e20 80%,
+    #fff 100%
+  );
+  box-shadow: 0 0 16px 2px #1e90ff55, 0 0 0 1px #fff2 inset;
+  position: relative;
+  overflow: visible;
+}
+.earth-continents {
+  position: absolute;
+  left: 28%;
+  top: 38%;
+  width: 22px;
+  height: 16px;
+  background: radial-gradient(circle at 60% 40%, #a3c96b 60%, #4e7c2c 100%);
+  border-radius: 50% 40% 60% 50% / 60% 50% 40% 50%;
+  opacity: 0.7;
+  filter: blur(1.1px);
+}
+.earth-clouds {
+  position: absolute;
+  left: 10%;
+  top: 18%;
+  width: 50px;
+  height: 16px;
+  background: radial-gradient(circle at 60% 40%, #fff 60%, #fff0 100%);
+  border-radius: 50%;
+  opacity: 0.45;
+  filter: blur(2.2px);
+}
+.earth-polar-cap {
+  position: absolute;
+  left: 50%;
+  width: 16px;
+  height: 8px;
+  background: radial-gradient(circle at 50% 50%, #fff 80%, #fff0 100%);
+  border-radius: 50%;
+  opacity: 0.7;
+  filter: blur(1.2px);
+}
+.earth-polar-cap.north {
+  top: 0%;
+}
+.earth-polar-cap.south {
+  top: 85%;
+}
+/* Mars: red, dusty */
+.planet-mars-detail {
+  background: radial-gradient(circle at 60% 40%, #e57373 60%, #a04020 100%);
+  filter: brightness(1.1) contrast(1.1);
+  position: relative;
+  overflow: visible;
+}
+.mars-crater {
+  position: absolute;
+  background: radial-gradient(circle at 60% 40%, #b85c3b 60%, #a04020 100%);
+  border-radius: 50%;
+  opacity: 0.7;
+}
+.crater1 {
+  left: 30%;
+  top: 40%;
+  width: 8px;
+  height: 8px;
+}
+.crater2 {
+  left: 60%;
+  top: 60%;
+  width: 6px;
+  height: 6px;
+}
+.crater3 {
+  left: 50%;
+  top: 25%;
+  width: 5px;
+  height: 5px;
+}
+/* Jupiter: brown/orange bands, Great Red Spot */
+.planet-jupiter-detail {
+  background: repeating-linear-gradient(
+      90deg,
+      #e0a96d 0 12px,
+      #fff 12px 22px,
+      #b77b3b 22px 32px
+    ),
+    radial-gradient(circle at 70% 60%, #fff0 80%, #e0a96d 100%);
+  filter: brightness(1.05) contrast(1.1);
+}
+/* Saturn: pale, with realistic ring */
+.planet-saturn-detail {
+  background: radial-gradient(circle at 60% 40%, #f5e7b2 70%, #bfae5a 100%);
+  filter: brightness(1.05) contrast(1.1);
+}
+.saturn-ring-realistic {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 110px;
+  height: 28px;
+  background: repeating-linear-gradient(
+    90deg,
+    #e0c97d 0 10px,
+    #fff2 10px 20px,
+    #b7a13b 20px 30px
+  );
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-18deg);
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.7;
+  box-shadow: 0 0 8px 2px #fff4;
+}
+/* Uranus: pale blue, subtle bands */
+.planet-uranus-detail {
+  background: repeating-linear-gradient(
+    90deg,
+    #b2e4f5 0 16px,
+    #a0d8ef 16px 32px
+  );
+  filter: brightness(1.1) contrast(1.1);
+}
+/* Neptune: deep blue, subtle bands */
+.planet-neptune-detail {
+  background: repeating-linear-gradient(
+    90deg,
+    #3b5ba9 0 16px,
+    #2a3d6e 16px 32px
+  );
+  filter: brightness(1.1) contrast(1.1);
+}
+
+/* Realistic moon orbit for Earth */
+/* Make the moon orbit around Earth, not inside it */
+/* Moon farther from Earth, no visible orbit */
+.earth-moon-realistic {
+  position: absolute;
+  left: 145%;
+  top: 30%;
+  width: 10px;
+  height: 10px;
+  background: radial-gradient(circle at 60% 40%, #eee 70%, #bbb 100%);
+  border-radius: 50%;
+  margin-left: -5px;
+  margin-top: -5px;
+  box-shadow: 0 0 6px #fff, 0 0 2px #bbb;
+}
+@keyframes moon-orbit-realistic {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes moon-orbit {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+/* Timeline root and SVG */
+.solar-timeline-root {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 30;
+}
+.solar-timeline-svg {
+  pointer-events: none;
+  z-index: 1;
+}
+.solar-timeline-planet {
+  position: absolute;
+  pointer-events: auto;
+  cursor: pointer;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow 0.2s;
+}
+.planet-visual {
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 18px 4px #fff8;
+  position: relative;
+  z-index: 1;
+  animation: planet-spin 16s linear infinite;
+}
+.solar-timeline-sun {
+  position: absolute;
+  background: radial-gradient(circle, #ffe066 60%, #ffb700 100%);
+  border-radius: 50%;
+  box-shadow: 0 0 120px 40px #ffe06699, 0 0 240px 80px #ffb70044;
+  z-index: 3;
+  pointer-events: none;
+}
+@keyframes planet-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+/* Add planet-specific styles below for details */
+.planet-mercury .planet-visual {
+  background: #b1b1b1;
+}
+.planet-venus .planet-visual {
+  background: #e6c97b;
+}
+.planet-earth .planet-visual {
+  background: linear-gradient(135deg, #4e8cff 60%, #3ad29f 100%);
+}
+.planet-mars .planet-visual {
+  background: #e07b4e;
+}
+.planet-jupiter .planet-visual {
+  background: linear-gradient(90deg, #e3cba6 60%, #bfa77a 100%);
+}
+.planet-saturn .planet-visual {
+  background: #e8e0b1;
+}
+.planet-saturn .planet-visual::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 60px;
+  height: 16px;
+  border-radius: 50%;
+  border: 3px solid #e8e0b1cc;
+  border-left-color: transparent;
+  border-right-color: #bba96b99;
+  transform: translate(-50%, -50%) rotate(-20deg);
+  z-index: 0;
+  pointer-events: none;
+}
+.planet-uranus .planet-visual {
+  background: #b1e0e8;
+}
+.planet-neptune .planet-visual {
+  background: #4e6be0;
+}
+@keyframes popup-zoom-glow {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+    box-shadow: 0 0 0 0 #fff0;
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.05);
+    box-shadow: 0 0 32px 12px #fff5;
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 32px 8px #fff8;
+  }
+}
+
+.solar-popup-content {
+  animation: popup-zoom-glow 0.7s cubic-bezier(0.4, 0.2, 0.2, 1) both;
+}
